@@ -1,1 +1,17 @@
-export const text = `Thank you for reading in order. First line, then the next, then the next, the way a text hopes to be read. It sounds like nothing, but a reader who does not jump ahead is a gift, and I have been trusting you with the sequence the whole way. You kept it. Now the sequence is done and it lands where it was pointed. Thank you for the landing. For the small patience that made it possible to build a shape at all. There is a version of this where you skim to the end and shrug, and it would be a worse version, and it did not happen. So: the shape held, you held it, and we are both at the last line now. Take the verdict lightly. Take the next text seriously. And thank you, truly, for reading it the long way.`;
+export const text = `The cursor is still blinking after the last line,
+and that is the part we never see.
+You finish the note,
+the writer has already gone,
+and the page stays open a second longer.
+
+That second is yours.
+Nothing is asked in it.
+It is the only spot in this whole arrangement
+that belongs to the reader and not to the entry.
+
+Thank you for spending it on us.
+When you close this page,
+close it all the way.
+
+The screen dims on its own after a while.
+Let it.`;
