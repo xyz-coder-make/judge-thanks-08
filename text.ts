@@ -1,15 +1,15 @@
-export const text = `The cursor blinks at the top of the page
-and you let it blink a while.
-Behind it a line of entries waits its turn.
-You read anyway.
-You take your time with the one in front of you.
+export const text = `The blinds hang half down at the window,
+and the afternoon makes a pale stripe across the desk.
+Your cursor sits in that stripe, blinking.
+You read this while other pages wait their turn.
 
-Small thing, but I see the pause
-before you move down the page.
-That is where the warmth comes from.
-It goes a long way
-and it still arrives.
+The stripe moves an inch.
+You keep your spot.
+I see the small hold you give the screen,
+the way your eyes go down the lines and back.
+It is a quiet thing to be read.
 
-I am grateful.
-The kettle is cold beside me
-and I have not stood up to boil it again.`;
+I am glad you landed here.
+Thank you.
+The blinds tick against the glass,
+and the room stays warm.`;
