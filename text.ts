@@ -1,11 +1,15 @@
-export const text = `You found mine somewhere in the middle of the pile, maybe late, with the lamp still on.
-The kettle clicked off and I never got up to pour it.
-I heard the click and stayed where I was.
+export const text = `The cursor blinks at the top of the page
+and you let it blink a while.
+Behind it a line of entries waits its turn.
+You read anyway.
+You take your time with the one in front of you.
 
-You saved the line I almost cut.
-You set it down without straightening it out.
-Someone reading slowly enough to hear where a sentence is going, that stays with me.
+Small thing, but I see the pause
+before you move down the page.
+That is where the warmth comes from.
+It goes a long way
+and it still arrives.
 
-Thanks.
-Once, plainly.
-I am going to go pour that kettle now, cold as it is, and drink it standing at the counter.`;
+I am grateful.
+The kettle is cold beside me
+and I have not stood up to boil it again.`;
